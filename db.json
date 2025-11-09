@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "id": "63e9",
+      "name": "Projeto 1",
+      "budget": "10000",
+      "category": {
+        "id": "2",
+        "name": "Desenvolvimento"
+      },
+      "cost": 100,
+      "services": [
+        {
+          "name": "Serviço 1",
+          "cost": "100",
+          "description": "Boa",
+          "id": "79377dd6-3e64-4d22-9df6-8ac3efd72f14"
+        }
+      ]
+    },
+    {
+      "id": "393b",
+      "name": "Projeto 2",
+      "budget": "20000",
+      "category": {
+        "id": "3",
+        "name": "Design"
+      },
+      "cost": -92,
+      "services": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    }
+  ]
+}
